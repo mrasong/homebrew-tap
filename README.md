@@ -1,35 +1,49 @@
 # homebrew-tap
 
-Homebrew tap for [TimothyYe/godns](https://github.com/TimothyYe/godns) — a self-hosted dynamic DNS (DDNS) client with multi-provider support and a built-in web panel.
+Personal Homebrew tap for tools maintained or mirrored by [mrasong](https://github.com/mrasong).
+
+## Usage
+
+```bash
+# Add this tap once
+brew tap mrasong/tap
+
+# Install a formula
+brew install mrasong/tap/<formula>
+
+# Upgrade installed formulas
+brew update && brew upgrade mrasong/tap/<formula>
+```
 
 ## Supported Platforms
 
 - macOS (Apple Silicon / Intel)
 - Linux (ARM64 / AMD64)
 
-## Install
+## Formulas
 
-```bash
-brew install mrasong/tap/godns
-```
+| Formula | Description | Install |
+| --- | --- | --- |
+| [one](https://github.com/mrasong/one) | Minimal CLI and server for temporary HTML and Markdown pages with true deletion | `brew install mrasong/tap/one` |
+| [godns](https://github.com/TimothyYe/godns) | Self-hosted dynamic DNS (DDNS) client with multi-provider support and a built-in web panel | `brew install mrasong/tap/godns` |
 
-## Configure
+## Formula Notes
 
-Intel Mac / Linux:
+### one
 
-```bash
-vi /usr/local/etc/godns.yaml
-```
+- Quick start: `one --help` (CLI client) or `one serve` (self-hosted SQLite server).
+- `Formula/one.rb` is automatically updated by GoReleaser when a new release of [mrasong/one](https://github.com/mrasong/one) is published.
 
-Apple Silicon Mac:
+### godns
 
-```bash
-vi /opt/homebrew/etc/godns.yaml
-```
+Configure:
+
+- Apple Silicon Mac: `vi /opt/homebrew/etc/godns.yaml`
+- Intel Mac / Linux: `vi /usr/local/etc/godns.yaml`
 
 See [godns sample config](https://github.com/TimothyYe/godns/blob/master/config.yaml) for available options.
 
-## Service
+Service:
 
 ```bash
 brew services start godns
@@ -37,6 +51,8 @@ brew services stop godns
 brew services restart godns
 ```
 
-## Auto Update
+`Formula/godns.rb` is automatically updated via GitHub Actions when a new godns release is published. See [workflow](.github/workflows/update-godns.yml).
 
-Formula is automatically updated via GitHub Actions when a new godns release is published. See [workflow](.github/workflows/update-godns.yml).
+## License
+
+[MIT](./LICENSE)
