@@ -24,15 +24,15 @@ brew update && brew upgrade mrasong/tap/<formula>
 
 | Formula | Description | Install |
 | --- | --- | --- |
-| [one](https://github.com/mrasong/one) | Minimal CLI and server for temporary HTML and Markdown pages with true deletion | `brew install mrasong/tap/one` |
+| [temo](https://github.com/mrasong/temo) | Minimal CLI and server for temporary HTML and Markdown pages with true deletion | `brew install mrasong/tap/temo` |
 | [godns](https://github.com/TimothyYe/godns) | Self-hosted dynamic DNS (DDNS) client with multi-provider support and a built-in web panel | `brew install mrasong/tap/godns` |
 
 ## Formula Notes
 
-### one
+### temo
 
-- Quick start: `one --help` (CLI client) or `one serve` (self-hosted SQLite server).
-- `Formula/one.rb` is automatically updated by GoReleaser when a new release of [mrasong/one](https://github.com/mrasong/one) is published.
+- Quick start: `temo --help` (CLI client) or `temo serve` (self-hosted SQLite server).
+- `Formula/temo.rb` is automatically updated by GoReleaser when a new release of [mrasong/temo](https://github.com/mrasong/temo) is published.
 
 ### godns
 
