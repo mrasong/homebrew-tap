@@ -5,21 +5,21 @@
 class Temo < Formula
   desc "Minimal CLI and server for temporary HTML and Markdown pages with true deletion"
   homepage "https://github.com/mrasong/temo"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/mrasong/temo/releases/download/v0.2.0/temo_0.2.0_darwin_amd64.tar.gz"
-      sha256 "a283c8c74a2952a0ec3ee6c7f23abce847f29c653961d9d8849f2dd0d0f78ddd"
+      url "https://github.com/mrasong/temo/releases/download/v0.3.0/temo_0.3.0_darwin_amd64.tar.gz"
+      sha256 "06ab3c462daa21a046829239dad1f2935c80b89dfe0b20db871b0d52a72eacfe"
 
       define_method(:install) do
         bin.install "temo"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/mrasong/temo/releases/download/v0.2.0/temo_0.2.0_darwin_arm64.tar.gz"
-      sha256 "d0bdfa667ccf7a289e4935dfcbf06eba2f068fce801fa5fad39c554b097013ba"
+      url "https://github.com/mrasong/temo/releases/download/v0.3.0/temo_0.3.0_darwin_arm64.tar.gz"
+      sha256 "ba34b0a8e9efdcda86bd8a7b7bcdf69b1b40efe03446aabdebd95dfbc3ce9367"
 
       define_method(:install) do
         bin.install "temo"
@@ -29,15 +29,15 @@ class Temo < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mrasong/temo/releases/download/v0.2.0/temo_0.2.0_linux_amd64.tar.gz"
-      sha256 "7f422df5db3b45563178b257a4682610a4e6b0e14ac4078c3d75bf48f3cf432b"
+      url "https://github.com/mrasong/temo/releases/download/v0.3.0/temo_0.3.0_linux_amd64.tar.gz"
+      sha256 "e4d57b17462ece4789553833fa6b8196ec76a433586453c9e2765948716ea5d3"
       define_method(:install) do
         bin.install "temo"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mrasong/temo/releases/download/v0.2.0/temo_0.2.0_linux_arm64.tar.gz"
-      sha256 "6155dfc77c0639a303aaf77142094fef50f1a7d696bc975521cc98868a220eab"
+      url "https://github.com/mrasong/temo/releases/download/v0.3.0/temo_0.3.0_linux_arm64.tar.gz"
+      sha256 "0e4a0def7a614018135401e0a14b920d02910d1c015a0002123fb2e7b96896ca"
       define_method(:install) do
         bin.install "temo"
       end
