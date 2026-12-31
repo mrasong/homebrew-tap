@@ -2,8 +2,8 @@ cask "arto" do
   arch arm: "arm64", intel: "x86_64"
 
   version "0.1.0"
-  sha256 arm:   "cb7ff12ad4103859d1a4a72bc504c6b9c484f0a7687b768cce23f059fce7e586",
-         intel: "03369fd7ba2ee10bda3d680a1ec2be6836a64c5164ba23988e82eb2229fd6f33"
+  sha256 arm:   "c46dbafd430c1f3d56762b9f2ceb98f9c5fb1792575fe3d618833876150feff3",
+         intel: "013499a7e4090a57d2363ada457e12d952752959cbace22b13ff23447319938f"
 
   url "https://github.com/mrasong/arto/releases/download/v#{version}/Arto-#{version}-#{arch}.dmg"
   name "Arto"
