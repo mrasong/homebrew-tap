@@ -11,7 +11,10 @@ brew tap mrasong/tap
 # Install a formula
 brew install mrasong/tap/<formula>
 
-# Upgrade installed formulas
+# Install a cask (macOS GUI app)
+brew install --cask mrasong/tap/<cask>
+
+# Upgrade installed formulas / casks
 brew update && brew upgrade mrasong/tap/<formula>
 ```
 
@@ -20,6 +23,12 @@ brew update && brew upgrade mrasong/tap/<formula>
 - macOS (Apple Silicon / Intel)
 - Linux (ARM64 / AMD64)
 
+## Casks
+
+| Cask | Description | Install |
+| --- | --- | --- |
+| [arto](https://github.com/mrasong/arto) | Lightweight macOS menubar Cloudflare R2 image host with built-in CLI | `brew install --cask mrasong/tap/arto` |
+
 ## Formulas
 
 | Formula | Description | Install |
@@ -27,7 +36,13 @@ brew update && brew upgrade mrasong/tap/<formula>
 | [temo](https://github.com/mrasong/temo) | Minimal CLI and server for temporary HTML and Markdown pages with true deletion | `brew install mrasong/tap/temo` |
 | [godns](https://github.com/TimothyYe/godns) | Self-hosted dynamic DNS (DDNS) client with multi-provider support and a built-in web panel | `brew install mrasong/tap/godns` |
 
-## Formula Notes
+## Formula & Cask Notes
+
+### arto
+
+- Requires macOS 15.0+ (Sequoia or later); ships both `arm64` and `x86_64` DMGs.
+- Automatically links the built-in CLI (`arto`) alongside `Arto.app`.
+- `Casks/arto.rb` is automatically updated by GitHub Actions when a new release of [mrasong/arto](https://github.com/mrasong/arto) is published.
 
 ### temo
 
